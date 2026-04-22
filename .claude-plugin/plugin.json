@@ -1,0 +1,13 @@
+{
+  "name": "stories-that-stick",
+  "version": "1.0.0",
+  "description": "Storytelling framework skills based on Kindra Hall's Stories That Stick — build, find, analyze, and convert business stories for sales, leadership, investors, and customers.",
+  "skills": [
+    "skills/story-analyze",
+    "skills/story-find",
+    "skills/story-founder",
+    "skills/story-purpose",
+    "skills/story-customer",
+    "skills/story-value"
+  ]
+}
