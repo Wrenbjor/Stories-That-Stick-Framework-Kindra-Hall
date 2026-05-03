@@ -1,4 +1,3 @@
-
 ---
 name: story-value
 description: Builds a Value Story — the Kindra Hall / Stories That Stick framework for selling, pitching, or marketing a product or service by showing the transformation a customer experiences, not by listing features. Use whenever the user is writing sales copy, a pitch, marketing messaging, a sales deck slide, a landing page, an ad, a proposal, a "why buy this" explanation, an elevator pitch for a product, or anything where they're trying to convince someone to buy or try something. Also use when the user says phrases like "help me sell this," "how do I pitch this," "my marketing isn't converting," "write copy for...," "describe the value of...," "write a value story," or when they complain their product description is "flat," "feature-heavy," or "not landing." Trigger even if the user doesn't say the words "value story" — if the goal is to close a sales/marketing gap between a product and a prospect, this is the skill.
